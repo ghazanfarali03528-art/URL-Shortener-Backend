@@ -5,8 +5,6 @@ import { AppSidebar } from "@/components/dashboard/app-sidebar";
 import { DashboardTopbar } from "@/components/dashboard/dashboard-topbar";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 
-export const instant = false;
-
 export const metadata = {
   title: "Dashboard",
   description: "Create and manage short links.",
